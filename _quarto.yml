@@ -12,6 +12,8 @@ website:
         text: Início
       - href: participacao.qmd
         text: Participação
+      - href: custo.qmd
+        text: Custo
       - href: votacoes.qmd
         text: Votações nominais
       - href: sessoes.qmd

@@ -18,6 +18,7 @@ Registro público montado a partir do SAPL da ALEAC (sapl.al.ac.leg.br). Cobre d
 ## O que o painel mostra
 
 - **[Participação](participacao.qmd)** — presenças, faltas, tempo de sessão e índice de participação de cada deputado.
+- **[Custo por deputado](custo.qmd)** — o bloco "deputados" do portal, por ano e por cadeira, e o custo por presença.
 - **[Votações nominais](votacoes.qmd)** — quem votou o quê em cada uma das 42 votações com voto individual registrado.
 - **[Sessões](sessoes.qmd)** — as 280 sessões, duração e número de presentes.
 - **[Metodologia](metodologia.qmd)** — fonte, definições e os limites do dado.
@@ -44,6 +45,6 @@ Registro público montado a partir do SAPL da ALEAC (sapl.al.ac.leg.br). Cobre d
 ## Descarregar
 
 - [Planilha completa (xlsx)](downloads/aleac_deputados.xlsx)
-- [Votos nominais (csv)](downloads/votos_nominais.csv) · [Matriz deputado × votação (csv)](downloads/matriz_votos.csv) · [Participação (csv)](downloads/participacao_deputados.csv) · [Sessões (csv)](downloads/sessoes.csv) · [Faltas (csv)](downloads/faltas_sessoes.csv)
+- [Votos nominais (csv)](downloads/votos_nominais.csv) · [Matriz deputado × votação (csv)](downloads/matriz_votos.csv) · [Participação (csv)](downloads/participacao_deputados.csv) · [Custo por deputado (csv)](downloads/custo_por_deputado.csv) · [Composição do custo (csv)](downloads/custo_rubricas_ano.csv) · [Sessões (csv)](downloads/sessoes.csv) · [Faltas (csv)](downloads/faltas_sessoes.csv)
 
 <p class="nota">Atualização: o SAPL registra o voto individual apenas em votação nominal. Nas demais (530 das 572 votações registradas, até 10/08/2026) só existe o resultado, sem voto por deputado. As listas de presença param em 25/08/2026 (26 sessões posteriores ainda sem lista).</p>

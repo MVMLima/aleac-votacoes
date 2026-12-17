@@ -1,0 +1,84 @@
+---
+title: "Custo por deputado"
+subtitle: "16ª legislatura (2023–2027) · bloco 'deputados' do portal da ALEAC · pago até 09/12/2026"
+---
+
+Custo direto registrado no orçamento para as 24 cadeiras: folha de subsídios, auxílio-saúde, auxílio-interiorização, ajuda de custo e encargos patronais (INSS e previdência). O portal publica esse bloco só no agregado das 24 cadeiras — **não existe valor individual por deputado**. Por isso o custo por cadeira é o mesmo para todos; o que muda de um para outro é o que cada um produziu por esse dinheiro (presenças, horas de sessão e votos).
+
+
+<div class="cards">
+  <div class="card"><b>R$ 112,1 mi</b><span>custo direto pago na legislatura</span></div>
+  <div class="card"><b>R$ 4,67 mi</b><span>por cadeira (2023–2026)</span></div>
+  <div class="card"><b>R$ 26,4 mil</b><span>custo por presença (mediana)</span></div>
+  <div class="card"><b>R$ 1.405 mil</b><span>por cadeira em 2025</span></div>
+</div>
+
+
+## Por ano
+
+<div class="tab-wrap "><table class="dados">
+<thead><tr><th>Ano</th><th>Empenhado</th><th>Pago</th><th>Pago por cadeira</th><th>Último empenho</th></tr></thead>
+<tbody>
+<tr><td>2023</td><td>R$ 22.587.984</td><td>R$ 21.728.778</td><td>R$ 905.366</td><td>2023-10-26</td></tr>
+<tr><td>2024</td><td>R$ 26.264.668</td><td>R$ 26.139.810</td><td>R$ 1.089.159</td><td>2024-02-20</td></tr>
+<tr><td>2025</td><td>R$ 34.334.120</td><td>R$ 33.729.041</td><td>R$ 1.405.377</td><td>2025-12-19</td></tr>
+<tr><td>2026</td><td>R$ 37.354.681</td><td>R$ 30.493.004</td><td>R$ 1.270.542</td><td>2026-02-03</td></tr>
+</tbody></table></div>
+
+<p class="nota">"Pago" é o valor efetivamente desembolsado dos empenhos daquele ano (inclusive restos a pagar). 2026 vai só até 09/12/2026 e ainda pode ter pagamento em dezembro. "Empenhado" inclui empenhos estimativos, por isso fica acima do pago.</p>
+
+## Composição do bloco (2023–2026, pago)
+
+<div class="tab-wrap "><table class="dados">
+<thead><tr><th>Rubrica</th><th>Pago no período</th><th>% do bloco</th><th>Por cadeira</th></tr></thead>
+<tbody>
+<tr><td>folha de subsídios</td><td>R$ 64.249.274</td><td>57,3%</td><td>R$ 2.677.053</td></tr>
+<tr><td>auxílio-saúde</td><td>R$ 20.727.594</td><td>18,5%</td><td>R$ 863.650</td></tr>
+<tr><td>auxílio-interiorização</td><td>R$ 16.335.176</td><td>14,6%</td><td>R$ 680.632</td></tr>
+<tr><td>INSS patronal</td><td>R$ 7.259.869</td><td>6,5%</td><td>R$ 302.495</td></tr>
+<tr><td>ajuda de custo</td><td>R$ 3.270.817</td><td>2,9%</td><td>R$ 136.284</td></tr>
+<tr><td>previdência patronal (Acre Previdência/RBPREV)</td><td>R$ 247.902</td><td>0,2%</td><td>R$ 10.329</td></tr>
+</tbody></table></div>
+
+## Custo por deputado
+
+Ordenado do maior para o menor custo por presença. "Custo do período" = pagamentos do bloco entre 01/02/2024 e 25/08/2026 (a janela em que há lista de presença) divididos entre as 24 cadeiras: R$ 3.329.582 por cadeira. José Luis e Marcus Cavalcante (cadeira do PDT) entram com o rateio pelos meses em que ocuparam a cadeira.
+
+<div class="tab-wrap full"><table class="dados">
+<thead><tr><th>Deputado</th><th>Partido</th><th>Custo da legislatura</th><th>Presenças</th><th>Custo por presença</th><th>Horas presente</th><th>Custo por hora</th><th>Índice de participação</th></tr></thead>
+<tbody>
+<tr><td>Antonia Sales</td><td>MDB</td><td>R$ 4.670.443</td><td>73</td><td>R$ 45.611</td><td>124.7</td><td>R$ 26.701</td><td>32.0%</td></tr>
+<tr><td>Clodoaldo Rodrigues</td><td>PP</td><td>R$ 4.670.443</td><td>90</td><td>R$ 36.995</td><td>152.1</td><td>R$ 21.891</td><td>44.0%</td></tr>
+<tr><td>Afonso Fernandes</td><td>UNIÃO</td><td>R$ 4.670.443</td><td>100</td><td>R$ 33.296</td><td>175.9</td><td>R$ 18.929</td><td>48.0%</td></tr>
+<tr><td>Fagner Calegário</td><td>UNIÃO</td><td>R$ 4.670.443</td><td>106</td><td>R$ 31.411</td><td>181.7</td><td>R$ 18.325</td><td>41.8%</td></tr>
+<tr><td>José Luis</td><td>PDT</td><td>R$ 4.564.565</td><td>26</td><td>R$ 30.838</td><td>42.2</td><td>R$ 19.000</td><td>59.7%</td></tr>
+<tr><td>Adailton Cruz</td><td>UNIÃO</td><td>R$ 4.670.443</td><td>108</td><td>R$ 30.829</td><td>179.3</td><td>R$ 18.570</td><td>49.5%</td></tr>
+<tr><td>Tadeu Hassem</td><td>REPUBLICANOS</td><td>R$ 4.670.443</td><td>110</td><td>R$ 30.269</td><td>190.8</td><td>R$ 17.451</td><td>50.5%</td></tr>
+<tr><td>André Vale</td><td>PP</td><td>R$ 4.670.443</td><td>114</td><td>R$ 29.207</td><td>201.6</td><td>R$ 16.516</td><td>54.9%</td></tr>
+<tr><td>Luiz Gonzaga</td><td>MDB</td><td>R$ 4.670.443</td><td>117</td><td>R$ 28.458</td><td>201.4</td><td>R$ 16.532</td><td>48.4%</td></tr>
+<tr><td>Tanizio Sá</td><td>MDB</td><td>R$ 4.670.443</td><td>118</td><td>R$ 28.217</td><td>201.1</td><td>R$ 16.557</td><td>52.0%</td></tr>
+<tr><td>Chico Viga</td><td>UNIÃO</td><td>R$ 4.670.443</td><td>120</td><td>R$ 27.747</td><td>184.8</td><td>R$ 18.017</td><td>46.9%</td></tr>
+<tr><td>Whendy Lima</td><td>UNIÃO</td><td>R$ 4.670.443</td><td>121</td><td>R$ 27.517</td><td>199.6</td><td>R$ 16.681</td><td>55.3%</td></tr>
+<tr><td>Arlenilson Cunha</td><td>PL</td><td>R$ 4.670.443</td><td>126</td><td>R$ 26.425</td><td>207.1</td><td>R$ 16.077</td><td>61.1%</td></tr>
+<tr><td>Gilberto Lira</td><td>UNIÃO</td><td>R$ 4.670.443</td><td>130</td><td>R$ 25.612</td><td>207.8</td><td>R$ 16.023</td><td>61.8%</td></tr>
+<tr><td>Gene Diniz</td><td>REPUBLICANOS</td><td>R$ 4.670.443</td><td>131</td><td>R$ 25.417</td><td>222.9</td><td>R$ 14.938</td><td>57.5%</td></tr>
+<tr><td>Pablo Bregense</td><td>UNIÃO</td><td>R$ 4.670.443</td><td>132</td><td>R$ 25.224</td><td>214.8</td><td>R$ 15.501</td><td>56.0%</td></tr>
+<tr><td>Eduardo Ribeiro</td><td>REPUBLICANOS</td><td>R$ 4.670.443</td><td>133</td><td>R$ 25.034</td><td>211.2</td><td>R$ 15.765</td><td>59.6%</td></tr>
+<tr><td>Michelle Melo</td><td>UNIÃO</td><td>R$ 4.670.443</td><td>135</td><td>R$ 24.664</td><td>228.3</td><td>R$ 14.584</td><td>58.5%</td></tr>
+<tr><td>Nicolau Junior</td><td>PP</td><td>R$ 4.670.443</td><td>137</td><td>R$ 24.304</td><td>227.5</td><td>R$ 14.636</td><td>60.4%</td></tr>
+<tr><td>Emerson Jarude</td><td>NOVO</td><td>R$ 4.670.443</td><td>139</td><td>R$ 23.954</td><td>239.9</td><td>R$ 13.879</td><td>57.8%</td></tr>
+<tr><td>Edvaldo Magalhães</td><td>PC DO B</td><td>R$ 4.670.443</td><td>146</td><td>R$ 22.805</td><td>248.0</td><td>R$ 13.426</td><td>68.4%</td></tr>
+<tr><td>Manoel Moraes</td><td>PP</td><td>R$ 4.670.443</td><td>151</td><td>R$ 22.050</td><td>245.5</td><td>R$ 13.562</td><td>64.0%</td></tr>
+<tr><td>Marcus Cavalcante</td><td>PDT</td><td>R$ 3.505.780</td><td>122</td><td>R$ 20.720</td><td>205.4</td><td>R$ 12.307</td><td>61.6%</td></tr>
+<tr><td>Maria Antônia</td><td>PP</td><td>R$ 4.670.443</td><td>161</td><td>R$ 20.681</td><td>263.4</td><td>R$ 12.641</td><td>71.6%</td></tr>
+<tr><td>Pedro Longo</td><td>MDB</td><td>R$ 4.670.443</td><td>165</td><td>R$ 20.179</td><td>262.0</td><td>R$ 12.708</td><td>68.7%</td></tr>
+</tbody></table></div>
+
+<p class="nota">Exemplo: Maria Antônia (161 presenças) custa R$ 20,7 mil por presença; Antonia Sales (73 presenças), R$ 45,6 mil. O custo por presença usa só a janela com lista publicada (01/02/2024 a 25/08/2026): pagamentos de set–dez/2026 e sessões sem lista ficam fora dos dois lados da conta.</p>
+
+## O que fica fora deste número
+
+- **Pessoal de gabinete.** A folha de comissionados da ALEAC foi de R$ 150,3 mi em 2026 e 1.958 servidores estão lotados no setor GABINETE — o portal não diz de qual deputado é cada um. Não entra no custo por cadeira.
+- **Verba indenizatória.** A base do portal tem 16.343 linhas, mas as datas estão corrompidas e quase tudo é de 2020–2022; não há registro de execução confiável para 2023–2026.
+- **Emendas estaduais.** São indicação de gasto, não custo do mandato.
+- Por isso o custo real de um mandato é maior do que o valor mostrado aqui — este é o piso verificável no portal.

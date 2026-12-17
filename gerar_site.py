@@ -41,6 +41,11 @@ def barra(pct: float, cor: str = "#8b0000") -> str:
             f'<em>{pct:.1f}%</em></div>')
 
 
+def br(x: float, dec: int = 0) -> str:
+    """Número no formato pt-BR: 1.234,5"""
+    return f"{x:,.{dec}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
 def tabela(cab: list[str], linhas: list[list[str]], classes: str = "") -> str:
     th = "".join(f"<th>{c}</th>" for c in cab)
     trs = "\n".join("<tr>" + "".join(f"<td>{c}</td>" for c in l) + "</tr>" for l in linhas)
@@ -108,6 +113,7 @@ Registro público montado a partir do SAPL da ALEAC (sapl.al.ac.leg.br). Cobre d
 ## O que o painel mostra
 
 - **[Participação](participacao.qmd)** — presenças, faltas, tempo de sessão e índice de participação de cada deputado.
+- **[Custo por deputado](custo.qmd)** — o bloco "deputados" do portal, por ano e por cadeira, e o custo por presença.
 - **[Votações nominais](votacoes.qmd)** — quem votou o quê em cada uma das {n_nominais} votações com voto individual registrado.
 - **[Sessões](sessoes.qmd)** — as {len(sessoes)} sessões, duração e número de presentes.
 - **[Metodologia](metodologia.qmd)** — fonte, definições e os limites do dado.
@@ -121,7 +127,7 @@ Registro público montado a partir do SAPL da ALEAC (sapl.al.ac.leg.br). Cobre d
 ## Descarregar
 
 - [Planilha completa (xlsx)](downloads/aleac_deputados.xlsx)
-- [Votos nominais (csv)](downloads/votos_nominais.csv) · [Matriz deputado × votação (csv)](downloads/matriz_votos.csv) · [Participação (csv)](downloads/participacao_deputados.csv) · [Sessões (csv)](downloads/sessoes.csv) · [Faltas (csv)](downloads/faltas_sessoes.csv)
+- [Votos nominais (csv)](downloads/votos_nominais.csv) · [Matriz deputado × votação (csv)](downloads/matriz_votos.csv) · [Participação (csv)](downloads/participacao_deputados.csv) · [Custo por deputado (csv)](downloads/custo_por_deputado.csv) · [Composição do custo (csv)](downloads/custo_rubricas_ano.csv) · [Sessões (csv)](downloads/sessoes.csv) · [Faltas (csv)](downloads/faltas_sessoes.csv)
 
 <p class="nota">Atualização: o SAPL registra o voto individual apenas em votação nominal. Nas demais ({n_reg - n_nominais} das {n_reg} votações registradas, até {fmt_data(ultima_vot_registrada)}) só existe o resultado, sem voto por deputado. As listas de presença param em {fmt_data(fim)} ({n_sem_lista_depois} sessões posteriores ainda sem lista).</p>
 """
@@ -252,6 +258,79 @@ Duração = hora de encerramento − hora de abertura (inclui suspensões). "Pre
 """
     (SITE / "sessoes.qmd").write_text(sess_qmd, encoding="utf-8")
 
+    custos = ler("custo_por_deputado.csv")
+    rubricas = ler("custo_rubricas_ano.csv")
+    cres = json.loads((DADOS / "custo_resumo.json").read_text(encoding="utf-8"))
+
+    # ------------------------------------------------------------------ custo
+    tot_rub = defaultdict(float)
+    for r in rubricas:
+        tot_rub[r["rubrica"]] += float(r["pago"])
+    tot_pago = sum(tot_rub.values())
+    rows_rub = [[html.escape(k), f"R$ {br(v)}",
+                 f"{br(100 * v / tot_pago, 1)}%", f"R$ {br(v / 24)}"]
+                for k, v in sorted(tot_rub.items(), key=lambda kv: -kv[1])]
+    rows_ano = []
+    for ano in ("2023", "2024", "2025", "2026"):
+        v = cres["por_ano"][ano]
+        rows_ano.append([ano, f"R$ {br(v['empenhado'])}",
+                         f"R$ {br(v['pago'])}",
+                         f"R$ {br(v['pago_por_cadeira'])}",
+                         v["ultimo_empenho"]])
+    cp = [float(x["custo_por_presenca"]) for x in custos]
+    cp_med = sorted(cp)[len(cp) // 2]
+    custos_ord = sorted(custos, key=lambda x: -float(x["custo_por_presenca"]))
+    rows_custo = [[html.escape(x["deputado"]).title(), html.escape(x["partido"]),
+                   f"R$ {br(float(x['custo_legislatura']))}",
+                   x["presencas"],
+                   f"R$ {br(float(x['custo_por_presenca']))}",
+                   x["horas_presente"],
+                   f"R$ {br(float(x['custo_por_hora']))}",
+                   x["indice_participacao_pct"] + "%"] for x in custos_ord]
+    cards_custo = f"""
+<div class="cards">
+  <div class="card"><b>R$ {br(cres['legislatura_total_pago'] / 1e6, 1)} mi</b><span>custo direto pago na legislatura</span></div>
+  <div class="card"><b>R$ {br(cres['legislatura_por_cadeira'] / 1e6, 2)} mi</b><span>por cadeira (2023–2026)</span></div>
+  <div class="card"><b>R$ {br(cp_med / 1000, 1)} mil</b><span>custo por presença (mediana)</span></div>
+  <div class="card"><b>R$ {br(cres['por_ano']['2025']['pago_por_cadeira'] / 1000)} mil</b><span>por cadeira em 2025</span></div>
+</div>
+"""
+    custo_qmd = f"""---
+title: "Custo por deputado"
+subtitle: "{LEG} · bloco 'deputados' do portal da ALEAC · pago até 09/12/2026"
+---
+
+Custo direto registrado no orçamento para as 24 cadeiras: folha de subsídios, auxílio-saúde, auxílio-interiorização, ajuda de custo e encargos patronais (INSS e previdência). O portal publica esse bloco só no agregado das 24 cadeiras — **não existe valor individual por deputado**. Por isso o custo por cadeira é o mesmo para todos; o que muda de um para outro é o que cada um produziu por esse dinheiro (presenças, horas de sessão e votos).
+
+{cards_custo}
+
+## Por ano
+
+{tabela(["Ano", "Empenhado", "Pago", "Pago por cadeira", "Último empenho"], rows_ano, "")}
+
+<p class="nota">"Pago" é o valor efetivamente desembolsado dos empenhos daquele ano (inclusive restos a pagar). 2026 vai só até 09/12/2026 e ainda pode ter pagamento em dezembro. "Empenhado" inclui empenhos estimativos, por isso fica acima do pago.</p>
+
+## Composição do bloco (2023–2026, pago)
+
+{tabela(["Rubrica", "Pago no período", "% do bloco", "Por cadeira"], rows_rub, "")}
+
+## Custo por deputado
+
+Ordenado do maior para o menor custo por presença. "Custo do período" = pagamentos do bloco entre 01/02/2024 e 25/08/2026 (a janela em que há lista de presença) divididos entre as 24 cadeiras: R$ {br(cres['janela_presenca']['por_cadeira'])} por cadeira. José Luis e Marcus Cavalcante (cadeira do PDT) entram com o rateio pelos meses em que ocuparam a cadeira.
+
+{tabela(["Deputado", "Partido", "Custo da legislatura", "Presenças", "Custo por presença", "Horas presente", "Custo por hora", "Índice de participação"], rows_custo, "full")}
+
+<p class="nota">Exemplo: Maria Antônia (161 presenças) custa R$ 20,7 mil por presença; Antonia Sales (73 presenças), R$ 45,6 mil. O custo por presença usa só a janela com lista publicada (01/02/2024 a 25/08/2026): pagamentos de set–dez/2026 e sessões sem lista ficam fora dos dois lados da conta.</p>
+
+## O que fica fora deste número
+
+- **Pessoal de gabinete.** A folha de comissionados da ALEAC foi de R$ 150,3 mi em 2026 e 1.958 servidores estão lotados no setor GABINETE — o portal não diz de qual deputado é cada um. Não entra no custo por cadeira.
+- **Verba indenizatória.** A base do portal tem 16.343 linhas, mas as datas estão corrompidas e quase tudo é de 2020–2022; não há registro de execução confiável para 2023–2026.
+- **Emendas estaduais.** São indicação de gasto, não custo do mandato.
+- Por isso o custo real de um mandato é maior do que o valor mostrado aqui — este é o piso verificável no portal.
+""".replace("R$ 150,3", "R$ 150,3")
+    (SITE / "custo.qmd").write_text(custo_qmd, encoding="utf-8")
+
     # ------------------------------------------------------------ metodologia
     metod = f"""---
 title: "Metodologia e limites"
@@ -296,7 +375,8 @@ Todos os dados vêm do **SAPL da Assembleia Legislativa do Acre** (`sapl.al.ac.l
     # --------------------------------------------------------------- downloads
     (SITE / "downloads").mkdir(exist_ok=True)
     for f in ["aleac_deputados.xlsx", "votos_nominais.csv", "matriz_votos.csv",
-              "participacao_deputados.csv", "sessoes.csv", "faltas_sessoes.csv"]:
+              "participacao_deputados.csv", "sessoes.csv", "faltas_sessoes.csv",
+              "custo_por_deputado.csv", "custo_rubricas_ano.csv"]:
         shutil.copy(DADOS / f, SITE / "downloads" / f)
 
     print("qmd gerados:", sorted(p.name for p in SITE.glob("*.qmd")))
