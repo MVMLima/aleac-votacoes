@@ -1,0 +1,49 @@
+---
+title: "ALEAC: como vota cada deputado"
+subtitle: "Votações nominais, presença e tempo de sessão na Assembleia Legislativa do Acre — 16ª legislatura (2023–2027)"
+---
+
+Registro público montado a partir do SAPL da ALEAC (sapl.al.ac.leg.br). Cobre de 01/02/2024 a 25/08/2026 (listas de presença) e de 26/06/2025 a 30/03/2026 (votos individuais) — todo o período com dados no SAPL.
+
+
+<div class="cards">
+  <div class="card"><b>25</b><span>deputados na legislatura</span></div>
+  <div class="card"><b>280</b><span>sessões registradas</span></div>
+  <div class="card"><b>42</b><span>votações nominais</span></div>
+  <div class="card"><b>709</b><span>votos individuais</span></div>
+  <div class="card"><b>233</b><span>sessões com lista de presença</span></div>
+</div>
+
+
+## O que o painel mostra
+
+- **[Participação](participacao.qmd)** — presenças, faltas, tempo de sessão e índice de participação de cada deputado.
+- **[Votações nominais](votacoes.qmd)** — quem votou o quê em cada uma das 42 votações com voto individual registrado.
+- **[Sessões](sessoes.qmd)** — as 280 sessões, duração e número de presentes.
+- **[Metodologia](metodologia.qmd)** — fonte, definições e os limites do dado.
+
+## Ranking de participação (primeiros 10)
+
+<div class="tab-wrap "><table class="dados">
+<thead><tr><th>Deputado</th><th>Partido</th><th>Índice de participação</th></tr></thead>
+<tbody>
+<tr><td>Maria Antônia</td><td>PP</td><td><div class="bar"><span style="width:71.6%;background:#8b0000"></span><em>71.6%</em></div></td></tr>
+<tr><td>Pedro Longo</td><td>MDB</td><td><div class="bar"><span style="width:68.7%;background:#8b0000"></span><em>68.7%</em></div></td></tr>
+<tr><td>Edvaldo Magalhães</td><td>PC DO B</td><td><div class="bar"><span style="width:68.4%;background:#8b0000"></span><em>68.4%</em></div></td></tr>
+<tr><td>Manoel Moraes</td><td>PP</td><td><div class="bar"><span style="width:64.0%;background:#8b0000"></span><em>64.0%</em></div></td></tr>
+<tr><td>Gilberto Lira</td><td>UNIÃO</td><td><div class="bar"><span style="width:61.8%;background:#8b0000"></span><em>61.8%</em></div></td></tr>
+<tr><td>Marcus Cavalcante</td><td>PDT</td><td><div class="bar"><span style="width:61.6%;background:#8b0000"></span><em>61.6%</em></div></td></tr>
+<tr><td>Arlenilson Cunha</td><td>PL</td><td><div class="bar"><span style="width:61.1%;background:#8b0000"></span><em>61.1%</em></div></td></tr>
+<tr><td>Nicolau Junior</td><td>PP</td><td><div class="bar"><span style="width:60.4%;background:#8b0000"></span><em>60.4%</em></div></td></tr>
+<tr><td>José Luis</td><td>PDT</td><td><div class="bar"><span style="width:59.7%;background:#8b0000"></span><em>59.7%</em></div></td></tr>
+<tr><td>Eduardo Ribeiro</td><td>REPUBLICANOS</td><td><div class="bar"><span style="width:59.6%;background:#8b0000"></span><em>59.6%</em></div></td></tr>
+</tbody></table></div>
+
+<p class="nota">Índice = (presenças em sessões com lista + votos registrados em nominal) ÷ (sessões com lista + votações nominais no período). Últimos: Clodoaldo Rodrigues (44.0%), Fagner Calegário (41.8%), Antonia Sales (32.0%).</p>
+
+## Descarregar
+
+- [Planilha completa (xlsx)](downloads/aleac_deputados.xlsx)
+- [Votos nominais (csv)](downloads/votos_nominais.csv) · [Matriz deputado × votação (csv)](downloads/matriz_votos.csv) · [Participação (csv)](downloads/participacao_deputados.csv) · [Sessões (csv)](downloads/sessoes.csv) · [Faltas (csv)](downloads/faltas_sessoes.csv)
+
+<p class="nota">Atualização: o SAPL registra o voto individual apenas em votação nominal. Nas demais (530 das 572 votações registradas, até 10/08/2026) só existe o resultado, sem voto por deputado. As listas de presença param em 25/08/2026 (26 sessões posteriores ainda sem lista).</p>

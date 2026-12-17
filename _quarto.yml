@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "ALEAC · votações e presença"
+  description: "Como vota cada deputado da Assembleia Legislativa do Acre — 16ª legislatura (2023–2027)"
+  site-url: https://mvmlima.github.io/aleac-votacoes/
+  navbar:
+    left:
+      - href: index.qmd
+        text: Início
+      - href: participacao.qmd
+        text: Participação
+      - href: votacoes.qmd
+        text: Votações nominais
+      - href: sessoes.qmd
+        text: Sessões
+      - href: metodologia.qmd
+        text: Metodologia
+    right:
+      - icon: github
+        href: https://github.com/MVMLima/aleac-votacoes
+        aria-label: GitHub
+  page-footer:
+    left: "Dados públicos do SAPL-ALEAC"
+    right: "Feito com [Quarto](https://quarto.org)"
+
+format:
+  html:
+    lang: pt-BR
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: true
